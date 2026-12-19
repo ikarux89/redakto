@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://redakto.ordentools.com/sitemap.xml

@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Redakto PRO — Descarga App Offline (Última Versión) | OrdenTools</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <style>
+    :root {
+      --bg: #F4F5F7;
+      --surface: #FFFFFF;
+      --topbar: #E9ECEF;
+      --ink: #111111;
+      --ink-strong: #111315;
+      --muted: #4E555E;
+      --border: #CBD2D9;
+      --green: #14532D;
+      --green-dark: #0F3F22;
+      --accent: #FF4F00;
+      --accent-hover: #D9532F;
+      --ok-bg: #ECFDF5;
+      --ok-border: #14532D;
+      --ok-text: #14532D;
+      --err-bg: #FEF2F2;
+      --err-border: #B91C1C;
+      --err-text: #991B1B;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .ot-topbar {
+      background: var(--topbar);
+      border-bottom: 1px solid var(--border);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .ot-topbar-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 8px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .ot-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--ink);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .ot-nav {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .ot-nav a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .ot-nav a:hover { color: var(--ink); }
+    .wrap {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 20px;
+    }
+    .card {
+      width: 100%;
+      max-width: 560px;
+      background: var(--surface);
+      border: 2px solid var(--ink-strong);
+      box-shadow: 6px 6px 0 var(--ink-strong);
+      padding: 28px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--green);
+      background: rgba(20, 83, 45, 0.08);
+      border: 1px solid var(--green);
+      padding: 4px 10px;
+      margin-bottom: 14px;
+    }
+    .dot {
+      width: 7px;
+      height: 7px;
+      background: var(--accent);
+      display: inline-block;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 26px;
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      font-weight: 700;
+    }
+    p {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 14.5px;
+      line-height: 1.55;
+    }
+    code {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12.5px;
+      background: var(--topbar);
+      border: 1px solid var(--border);
+      padding: 1px 5px;
+      color: var(--ink);
+    }
+    label {
+      display: block;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+    input {
+      width: 100%;
+      padding: 12px 14px;
+      border: 2px solid var(--ink-strong);
+      background: #FFFFFF;
+      color: var(--ink);
+      font-size: 14px;
+      font-family: 'IBM Plex Mono', monospace;
+    }
+    input:focus {
+      outline: none;
+      border-color: var(--green);
+      box-shadow: 3px 3px 0 var(--green);
+    }
+    button {
+      width: 100%;
+      margin-top: 14px;
+      padding: 13px 16px;
+      border: 2px solid var(--ink-strong);
+      background: var(--green);
+      color: #F4F5F7;
+      font-family: 'IBM Plex Mono', monospace;
+      font-weight: 700;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      cursor: pointer;
+      box-shadow: 4px 4px 0 var(--ink-strong);
+      transition: background 0.15s ease, transform 0.1s ease;
+    }
+    button:hover:not(:disabled) {
+      background: var(--accent-hover);
+      transform: translate(-1px, -1px);
+    }
+    button:disabled { opacity: 0.6; cursor: not-allowed; }
+    .msg {
+      margin-top: 14px;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px;
+      line-height: 1.5;
+      padding: 10px 12px;
+      border: 1.5px solid transparent;
+      display: none;
+    }
+    .msg.ok { display: block; background: var(--ok-bg); border-color: var(--ok-border); color: var(--ok-text); }
+    .msg.err { display: block; background: var(--err-bg); border-color: var(--err-border); color: var(--err-text); }
+    .foot {
+      margin-top: 22px;
+      padding-top: 16px;
+      border-top: 1.5px solid var(--border);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11.5px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .foot a {
+      color: var(--green);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .foot a:hover { color: var(--accent-hover); text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="ot-topbar">
+    <div class="ot-topbar-inner">
+      <a href="https://ordentools.com/" class="ot-brand">
+        <svg width="20" height="20" viewBox="0 0 32 32" fill="none" aria-hidden="true" style="display:block;flex-shrink:0;">
+          <rect width="32" height="32" fill="#F4F5F7"/>
+          <rect x="2" y="2" width="28" height="28" stroke="#111111" stroke-width="2.5"/>
+          <rect x="6" y="6" width="9" height="9" fill="#111111"/>
+          <rect x="17" y="6" width="9" height="9" fill="#FF4F00"/>
+          <rect x="6" y="17" width="20" height="3" fill="#111111"/>
+          <rect x="14.5" y="17" width="3" height="9" fill="#111111"/>
+        </svg>
+        ORDENTOOLS <span style="color:#4E555E;font-weight:400;">/ 01 REDAKTO · DESCARGAS PRO</span>
+      </a>
+      <div class="ot-nav">
+        <a href="https://redakto.ordentools.com/es/">APP WEB/PWA</a>
+        <a href="https://batchua.ordentools.com/">BATCHUA</a>
+        <a href="https://autonomos.ordentools.com/">AUTÓNOMOS</a>
+        <a href="https://pymes.ordentools.com/">PYMES</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <main class="card">
+      <span class="badge"><span class="dot"></span>Redakto PRO · Siempre última versión</span>
+      <h1>Descarga tu App 100 % Offline</h1>
+      <p>Introduce tu <strong>License Key de Gumroad</strong> (visible en tu recibo y biblioteca de Gumroad) para descargar la versión más reciente de <code>Redakto-Offline-App.html</code>. Esta descarga <strong>no consume</strong> activaciones de dispositivo.</p>
+
+      <form id="dlForm">
+        <label for="key">Clave de licencia Gumroad / Gumroad License Key</label>
+        <input id="key" name="key" type="text" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" autocomplete="off" required>
+        <button id="btn" type="submit">Descargar Redakto-Offline-App.html ↓</button>
+      </form>
+
+      <div id="msg" class="msg" role="status"></div>
+
+      <div class="foot">
+        <span>Doble clic en el .html para usarlo sin internet.</span>
+        <a href="https://redakto.ordentools.com/es/">Abrir app web/PWA →</a>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(location.search);
+    const keyInput = document.getElementById('key');
+    if (params.get('key')) keyInput.value = params.get('key').trim();
+
+    const form = document.getElementById('dlForm');
+    const btn = document.getElementById('btn');
+    const msg = document.getElementById('msg');
+
+    function setMsg(text, kind) {
+      msg.textContent = text;
+      msg.className = 'msg ' + kind;
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const license_key = keyInput.value.trim();
+      if (!license_key) return;
+      btn.disabled = true;
+      btn.textContent = 'Verificando licencia y preparando descarga...';
+      msg.className = 'msg';
+
+      try {
+        const res = await fetch('https://redakto.pages.dev/api/download', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ license_key, file: 'Redakto-Offline-App.html' }),
+        });
+
+        if (!res.ok) {
+          const err = await res.json().catch(() => ({}));
+          setMsg(err.message || 'No se pudo validar la clave de licencia.', 'err');
+          return;
+        }
+
+        const blob = await res.blob();
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'Redakto-Offline-App.html';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 10000);
+        setMsg('Descarga iniciada. Guarda Redakto-Offline-App.html y ábrelo con doble clic en tu equipo sin internet.', 'ok');
+      } catch {
+        setMsg('Error de red al conectar con el servidor. Inténtalo de nuevo.', 'err');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Descargar Redakto-Offline-App.html ↓';
+      }
+    });
+  </script>
+</body>
+</html>
