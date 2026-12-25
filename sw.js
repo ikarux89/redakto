@@ -1,5 +1,5 @@
 /* Redakto Offline Service Worker — generated automatically on build */
-const CACHE_NAME = "redakto-offline-4640f66526";
+const CACHE_NAME = "redakto-offline-e43c3a2803";
 const FONT_CACHE = 'redakto-fonts-v1';
 const PRECACHE_URLS = [
   "/",

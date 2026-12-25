@@ -1,0 +1,24 @@
+# Redakto — 100% Offline PDF & Image Redaction Tool (OrdenTools)
+
+> Permanent pixel-burn PDF and image redaction 100% offline in the browser (installable PWA or standalone `.html` app). Zero cloud uploads, verified 0-text export, metadata wiping, Auto-PII detection, and anti-fraud ID watermarks.
+
+- Website (EN): https://redakto.ordentools.com/
+- Website (ES): https://redakto.ordentools.com/es/
+- Parent studio (`llms.txt`): https://ordentools.com/llms.txt
+- Contact: hola@ordentools.com
+- Updated: 2026-12-25
+
+## Pricing
+- Free: Unlimited images/IDs + PDFs up to 3 pages (150 DPI), no forced watermarks.
+- Redakto PRO: €15 + VAT (one-time lifetime payment) — unlimited PDF pages, 250 DPI, batch Auto-PII & ZIP export, standalone offline `.html` app.
+
+## Key Pages (20 EN/ES URLs)
+- Redact PDF offline: https://redakto.ordentools.com/redact-pdf-offline/
+- Redact bank statements: https://redakto.ordentools.com/redact-bank-statement/
+- Redact ID / passport: https://redakto.ordentools.com/redact-id-passport/
+- Redact legal contracts: https://redakto.ordentools.com/redact-legal-contracts/
+- Proteger DNI online: https://redakto.ordentools.com/es/proteger-dni-online/
+- Censurar PDF sin subirlo: https://redakto.ordentools.com/es/censurar-pdf-sin-subir/
+- Ocultar datos de nómina: https://redakto.ordentools.com/es/ocultar-datos-nomina/
+- Anonimizar contratos RGPD: https://redakto.ordentools.com/es/anonimizar-contratos-rgpd/
+- Sitemap: https://redakto.ordentools.com/sitemap.xml
