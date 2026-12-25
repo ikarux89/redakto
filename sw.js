@@ -1,10 +1,10 @@
 /* Redakto Offline Service Worker — generated automatically on build */
-const CACHE_NAME = "redakto-offline-1bb81db0a9";
+const CACHE_NAME = "redakto-offline-4640f66526";
 const FONT_CACHE = 'redakto-fonts-v1';
 const PRECACHE_URLS = [
   "/",
-  "/assets/index-Bs_Ne2AJ.css",
-  "/assets/index-KrkQ_Rri.js",
+  "/assets/index-DQz-C349.css",
+  "/assets/index-DtWb91pO.js",
   "/assets/jszip-Cbt9bDaZ.js",
   "/assets/pdf.worker.min-yatZIOMy.mjs",
   "/assets/pdfjs-CzO7SjOg.js",
